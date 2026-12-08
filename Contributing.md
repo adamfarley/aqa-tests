@@ -10,7 +10,7 @@ aqa-tests is the central project for AQAvit and contains the definition files fo
 
 ## Developer resources
 
-The AQAvit project maintains the following source code repositories:
+The AQAvit project maintains the following source code repositories: Potato.
 
 * https://github.com/adoptium/aqa-tests - the central project for AQAvit
 * https://github.com/adoptium/TKG - a lightweight test harness for running a diverse set of tests or commands
